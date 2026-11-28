@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>在建築選單中自動將相似的建築物歸為一組</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>同一分頁中相似的建築物會共用一個按鈕，點擊後會開啟包含所有這些建築物的選單。即使關閉此選項，你在「群組」中自行建立的群組仍會保留。</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>整理工作台的「新增工作」選單</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>工作台的「新增工作」按鈕會開啟一個視窗，依分類列出配方，並提供搜尋框與各配方的詳細資訊。Shift+點擊則改為開啟含子選單的選單。</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>整理手術選單</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>固定的子選單，依序為：施用藥物、收藏、安裝義肢與植入物、器官與摘除。過長的清單會依身體部位分開。</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus 已啟用，因此工作選單交由它處理。若要使用本模組的選單，請停用它。</RM_Setting_CBMActive>
+
+	<RM_Favorites>收藏</RM_Favorites>
+	<RM_Favorite_Add>加入收藏</RM_Favorite_Add>
+	<RM_Favorite_Remove>移除收藏</RM_Favorite_Remove>
+	<RM_Ops_Administer>施用藥物</RM_Ops_Administer>
+	<RM_Ops_Install>安裝義肢與植入物</RM_Ops_Install>
+	<RM_Ops_Removal>器官與摘除</RM_Ops_Removal>
+	<RM_Ops_Other>其他手術</RM_Ops_Other>
+	<RM_CustomTabs>建築分頁</RM_CustomTabs>
+	<RM_CustomTabs_Desc>可以任意排列分頁、建立自己的分頁，並選擇每個分頁要放哪些內容。在某個分頁中勾選的建築物，會從原本所在的分頁移出。</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>新增分頁</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>我的分頁 {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>未命名分頁</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} 項</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>選擇項目</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>上移</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>下移</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>刪除分頁</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>要刪除分頁「{0}」嗎？其中的建築物會回到各自原本的分頁。</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>「{0}」中的建築物</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>只顯示此分頁的建築物</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>位於：{0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>恢復分頁順序</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>這是它原本所屬的分頁。若要移動它，請在目標分頁中勾選它。</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0}（{1} 種款式）</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>恢復分頁內容</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>要將所有建築物送回原本的分頁嗎？你自己建立的分頁會保留，但會變成空的。</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 項</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>新增工作：{0}</RM_AddBill_Title>
+	<RM_AddBill_All>全部</RM_AddBill_All>
+	<RM_AddBill_Other>其他</RM_AddBill_Other>
+	<RM_AddBill_General>一般</RM_AddBill_General>
+	<RM_AddBill_Work>工作量：{0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>沒有符合搜尋的結果。</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>也可以雙擊配方或按 Enter 新增。視窗會保持開啟，方便繼續新增。</RM_AddBill_AddTip>
+	<RM_Groups_Button>群組</RM_Groups_Button>
+	<RM_Groups_ButtonTip>選擇此分頁中哪些建築物共用一個按鈕，以及它們的順序。</RM_Groups_ButtonTip>
+	<RM_Groups_Title>群組</RM_Groups_Title>
+	<RM_Groups_SwitchTab>切換分頁</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>將建築物拖放到另一個建築物上即可合為一組，拖放到兩個按鈕之間則會移到該處。拖曳群組標題可移動整個群組。點擊建築物可查看更多選項。</RM_Groups_Hint>
+	<RM_Groups_AutoOff>設定中已關閉自動分組，因此只會顯示你自行建立的群組。</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>此分頁沒有可分組的建築物。</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>解散群組</RM_Groups_Dissolve>
+	<RM_Groups_Remove>移出群組</RM_Groups_Remove>
+	<RM_Groups_MoveTo>移至群組</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>與其他建築物組成新群組</RM_Groups_NewWith>
+	<RM_Groups_Reset>恢復自動分組</RM_Groups_Reset>
+	<RM_Groups_DropJoin>併入{0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>與{0}組成新群組</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>拖曳以移動，或點擊查看選項。</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>你已調整過它的位置。</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>尚無法使用。</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>復原</RM_Groups_Undo>
+	<RM_Groups_UndoTip>復原上一次的變更（Ctrl+Z）。</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>恢復此分頁</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>恢復群組</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>要將所有群組與按鈕順序恢復成本模組的預設狀態嗎？</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>編輯此分頁的群組...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>移到這裡</RM_Groups_DropMove>
+	<RM_Groups_DropOut>移出群組並放到這裡</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>將群組移到這裡</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>調整在群組內的位置</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>在按鈕上優先顯示</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>拖曳標題可移動整個群組。拖放到另一個群組上即可將兩者合併。</RM_Groups_HeaderTip>
+</LanguageData>

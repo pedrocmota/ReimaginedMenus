@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Raggruppa automaticamente gli edifici simili nel menu Architetto</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Gli edifici simili della stessa scheda condividono un unico pulsante. Cliccandoci sopra si apre un menu che li contiene tutti. I gruppi che crei tu in «Gruppi» restano anche con questa opzione disattivata.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Organizza il menu «Aggiungi ordine» dei banchi</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Il pulsante «Aggiungi ordine» dei banchi apre una finestra con le ricette divise per categoria, una casella di ricerca e i dettagli di ogni ricetta. Shift+clic apre invece un menu con sottomenu.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Organizza il menu delle operazioni</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Sottomenu fissi, in quest'ordine: somministra farmaci, preferiti, installa protesi e impianti, organi e rimozione. Gli elenchi lunghi sono suddivisi per parte del corpo.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus è attiva, quindi è lei a gestire i menu degli ordini. Disattivala per usare i menu di questa mod.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Preferiti</RM_Favorites>
+	<RM_Favorite_Add>Aggiungi ai preferiti</RM_Favorite_Add>
+	<RM_Favorite_Remove>Rimuovi dai preferiti</RM_Favorite_Remove>
+	<RM_Ops_Administer>Somministra farmaci</RM_Ops_Administer>
+	<RM_Ops_Install>Installa protesi e impianti</RM_Ops_Install>
+	<RM_Ops_Removal>Organi e rimozione</RM_Ops_Removal>
+	<RM_Ops_Other>Altre operazioni</RM_Ops_Other>
+	<RM_CustomTabs>Schede del menu Architetto</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Metti le schede nell'ordine che vuoi, creane di nuove e scegli cosa va in ognuna. Un edificio spuntato in una scheda lascia la scheda in cui si trovava.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Nuova scheda</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>La mia scheda {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Scheda senza nome</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} elementi</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Scegli elementi</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Sposta sopra</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Sposta sotto</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Elimina scheda</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Eliminare la scheda «{0}»? I suoi edifici tornano nelle schede originali.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Edifici in «{0}»</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Mostra solo gli edifici di questa scheda</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>in: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Ripristina l'ordine delle schede</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Questa è la sua scheda originale. Per spostarlo, spuntalo nella scheda in cui lo vuoi.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} varianti)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Ripristina il contenuto delle schede</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Rimandare ogni edificio nella sua scheda originale? Le tue schede restano, ma vuote.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 elemento</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Aggiungi ordine: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Tutte</RM_AddBill_All>
+	<RM_AddBill_Other>Altre</RM_AddBill_Other>
+	<RM_AddBill_General>Generale</RM_AddBill_General>
+	<RM_AddBill_Work>Quantità di lavoro: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Nessun risultato per questa ricerca.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Puoi anche fare doppio clic su una ricetta o premere Enter. La finestra resta aperta, così puoi aggiungerne altre.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Gruppi</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Scegli quali edifici di questa scheda condividono un pulsante, e in che ordine.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Gruppi</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Cambia scheda</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Rilascia un edificio su un altro per unirli, o tra due pulsanti per spostarlo lì. Trascina un gruppo dal titolo per spostare l'intero gruppo. Clicca su un edificio per altre opzioni.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Il raggruppamento automatico è disattivato nelle impostazioni, quindi compaiono solo i gruppi che crei tu.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Questa scheda non ha edifici da raggruppare.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Sciogli il gruppo</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Togli dal gruppo</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Sposta nel gruppo</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Nuovo gruppo con</RM_Groups_NewWith>
+	<RM_Groups_Reset>Torna all'automatico</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Unisci a {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Nuovo gruppo con {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Trascina per spostarlo, o clicca per le opzioni.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Hai cambiato la posizione di questo edificio.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Non ancora disponibile.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Annulla</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Annulla l'ultima modifica (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Ripristina questa scheda</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Ripristina i gruppi</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Riportare tutti i gruppi e l'ordine dei pulsanti alle impostazioni predefinite della mod?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Modifica i gruppi di questa scheda...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Sposta qui</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Togli dal gruppo e metti qui</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Sposta qui il gruppo</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Cambia posizione nel gruppo</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Mostra per primo sul pulsante</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Trascina il titolo per spostare l'intero gruppo. Rilascialo su un altro gruppo per unirli.</RM_Groups_HeaderTip>
+</LanguageData>

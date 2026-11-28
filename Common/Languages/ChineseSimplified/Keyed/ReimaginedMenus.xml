@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>在建筑规划菜单中自动将相似建筑归为一组</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>同一标签页中的相似建筑共用一个按钮，点击后会打开包含所有这些建筑的菜单。即使关闭此项，你在“分组”中自行创建的分组仍会保留。</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>整理工作台的“添加清单”菜单</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>工作台的“添加清单”按钮会打开一个窗口，按分类列出配方，并提供搜索框和每个配方的详情。Shift+点击则改为打开带子菜单的菜单。</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>整理手术菜单</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>固定的子菜单，依次为：施用药物、收藏、安装假肢与植入物、器官与摘除。过长的列表会按身体部位拆分。</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus 已启用，清单菜单交由它处理。如需使用本 Mod 的菜单，请禁用它。</RM_Setting_CBMActive>
+
+	<RM_Favorites>收藏</RM_Favorites>
+	<RM_Favorite_Add>加入收藏</RM_Favorite_Add>
+	<RM_Favorite_Remove>取消收藏</RM_Favorite_Remove>
+	<RM_Ops_Administer>施用药物</RM_Ops_Administer>
+	<RM_Ops_Install>安装假肢与植入物</RM_Ops_Install>
+	<RM_Ops_Removal>器官与摘除</RM_Ops_Removal>
+	<RM_Ops_Other>其他手术</RM_Ops_Other>
+	<RM_CustomTabs>建筑规划标签页</RM_CustomTabs>
+	<RM_CustomTabs_Desc>可以任意排列标签页、创建自己的标签页，并选择每个标签页里放哪些内容。在某个标签页中勾选的建筑会从原来所在的标签页移出。</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>新建标签页</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>我的标签页 {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>未命名标签页</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} 项</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>选择项目</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>上移</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>下移</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>删除标签页</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>删除标签页“{0}”？其中的建筑会回到各自原来的标签页。</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>“{0}”中的建筑</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>只显示此标签页的建筑</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>位于：{0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>恢复标签页顺序</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>这是它原本所在的标签页。要移动它，请在目标标签页中勾选它。</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0}（{1} 种款式）</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>恢复标签页内容</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>将所有建筑送回原来的标签页？你自建的标签页会保留，但会变为空。</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 项</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>添加清单：{0}</RM_AddBill_Title>
+	<RM_AddBill_All>全部</RM_AddBill_All>
+	<RM_AddBill_Other>其他</RM_AddBill_Other>
+	<RM_AddBill_General>通用</RM_AddBill_General>
+	<RM_AddBill_Work>工作量：{0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>没有符合搜索条件的结果。</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>也可以双击配方或按 Enter 添加。窗口会保持打开，方便继续添加。</RM_AddBill_AddTip>
+	<RM_Groups_Button>分组</RM_Groups_Button>
+	<RM_Groups_ButtonTip>选择此标签页中哪些建筑共用一个按钮，以及它们的顺序。</RM_Groups_ButtonTip>
+	<RM_Groups_Title>分组</RM_Groups_Title>
+	<RM_Groups_SwitchTab>切换标签页</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>把建筑拖到另一个建筑上可将两者合为一组，拖到两个按钮之间则会移到该处。拖动分组标题可移动整个分组。点击建筑可查看更多选项。</RM_Groups_Hint>
+	<RM_Groups_AutoOff>设置中已关闭自动分组，因此只显示你自行创建的分组。</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>此标签页没有可分组的建筑。</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>解散分组</RM_Groups_Dissolve>
+	<RM_Groups_Remove>移出分组</RM_Groups_Remove>
+	<RM_Groups_MoveTo>移至分组</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>与其他建筑组成新分组</RM_Groups_NewWith>
+	<RM_Groups_Reset>恢复自动分组</RM_Groups_Reset>
+	<RM_Groups_DropJoin>并入{0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>与{0}组成新分组</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>拖动以移动，点击查看选项。</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>你调整过它的位置。</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>尚不可用。</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>撤销</RM_Groups_Undo>
+	<RM_Groups_UndoTip>撤销上一步更改（Ctrl+Z）。</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>恢复此标签页</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>恢复分组</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>将所有分组和按钮顺序恢复为本 Mod 的默认状态？</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>编辑此标签页的分组...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>移到此处</RM_Groups_DropMove>
+	<RM_Groups_DropOut>移出分组并放到此处</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>将分组移到此处</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>调整在组内的位置</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>在按钮上优先显示</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>拖动标题可移动整个分组。拖到另一个分组上可将两者合并。</RM_Groups_HeaderTip>
+</LanguageData>

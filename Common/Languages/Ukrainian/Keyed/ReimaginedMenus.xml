@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Автоматично групувати схожі споруди в меню «Проєктування»</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Схожі споруди з однієї вкладки об’єднуються під однією кнопкою. Натискання на неї відкриває меню з усіма варіантами. Групи, які ви створили самі в розділі «Групи», лишаються, навіть якщо цю опцію вимкнено.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Упорядкувати меню «Додати замовлення» верстатів</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Кнопка «Додати замовлення» на верстатах відкриває вікно з рецептами за категоріями, пошуком і подробицями кожного рецепта. Shift+ЛКМ натомість відкриває меню з підменю.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Упорядкувати меню операцій</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Фіксовані підменю в такому порядку: дати препарати, обране, встановити протези та імпланти, органи та вилучення. Довгі списки поділено за частинами тіла.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Увімкнено мод Categorized Bill Menus, тож меню замовлень лишаються за ним. Вимкніть його, щоб користуватися меню цього мода.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Обране</RM_Favorites>
+	<RM_Favorite_Add>Додати до обраного</RM_Favorite_Add>
+	<RM_Favorite_Remove>Прибрати з обраного</RM_Favorite_Remove>
+	<RM_Ops_Administer>Дати препарати</RM_Ops_Administer>
+	<RM_Ops_Install>Встановити протези та імпланти</RM_Ops_Install>
+	<RM_Ops_Removal>Органи та вилучення</RM_Ops_Removal>
+	<RM_Ops_Other>Інші операції</RM_Ops_Other>
+	<RM_CustomTabs>Вкладки меню «Проєктування»</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Розставляйте вкладки в будь-якому порядку, створюйте власні й вибирайте, що буде в кожній. Споруда, позначена у вкладці, зникає з тієї, де була раніше.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Нова вкладка</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Моя вкладка {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Вкладка без назви</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>Елементів: {0}</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Вибрати елементи</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Перемістити вище</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Перемістити нижче</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Видалити вкладку</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Видалити вкладку «{0}»? Її споруди повернуться до своїх початкових вкладок.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Споруди у вкладці «{0}»</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Показувати лише споруди цієї вкладки</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>вкладка: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Відновити порядок вкладок</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Це початкова вкладка споруди. Щоб перенести споруду, позначте її в потрібній вкладці.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} (варіантів: {1})</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Відновити вміст вкладок</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Повернути всі споруди до їхніх початкових вкладок? Ваші вкладки залишаться, але стануть порожніми.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 елемент</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Додати замовлення: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Усі</RM_AddBill_All>
+	<RM_AddBill_Other>Інше</RM_AddBill_Other>
+	<RM_AddBill_General>Загальне</RM_AddBill_General>
+	<RM_AddBill_Work>Обсяг роботи: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Нічого не знайдено.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Рецепт також можна додати подвійним клацанням або клавішею Enter. Вікно лишається відкритим, щоб можна було додати ще.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Групи</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Виберіть, які споруди цієї вкладки об’єднуються під однією кнопкою і в якому порядку.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Групи</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Змінити вкладку</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Перетягніть споруду на іншу, щоб об’єднати їх, або між двома кнопками, щоб перемістити її туди. Тягніть групу за заголовок, щоб перемістити її цілком. Клацніть споруду, щоб побачити більше дій.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Автоматичне групування вимкнено в налаштуваннях, тому показано лише групи, створені вами.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>У цій вкладці немає споруд для групування.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Розгрупувати</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Прибрати з групи</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Перемістити до групи</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Нова група з</RM_Groups_NewWith>
+	<RM_Groups_Reset>Повернути автоматичне розміщення</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Об’єднати з: {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Нова група з: {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Перетягніть, щоб перемістити, або клацніть, щоб відкрити дії.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Ви змінили розміщення цієї споруди.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Поки що недоступно.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Скасувати</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Скасувати останню зміну (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Відновити цю вкладку</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Відновити групи</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Повернути всі групи й порядок кнопок до вигляду, який задає мод?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Редагувати групи цієї вкладки...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Перемістити сюди</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Прибрати з групи й поставити сюди</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Перемістити групу сюди</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Змінити місце в групі</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Показувати першою на кнопці</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Перетягніть заголовок, щоб перемістити всю групу. Відпустіть її на іншій групі, щоб об’єднати їх.</RM_Groups_HeaderTip>
+</LanguageData>

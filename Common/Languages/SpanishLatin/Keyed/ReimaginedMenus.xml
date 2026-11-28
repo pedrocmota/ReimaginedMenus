@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Agrupar automáticamente los edificios similares en el menú Arquitecto</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Los edificios similares de una misma pestaña comparten un botón. Al hacer clic en él se abre un menú con todos ellos. Los grupos que armes tú en "Grupos" se mantienen aunque esta opción esté desactivada.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Organizar el menú "Añadir proyecto" de las mesas de trabajo</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>El botón "Añadir proyecto" de las mesas de trabajo abre una ventana con las recetas por categoría, un buscador y los detalles de cada receta. Si haces Shift+clic, se abre en su lugar un menú con submenús.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Organizar el menú de operaciones</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Submenús fijos, en este orden: administrar drogas, favoritos, instalar prótesis e implantes, órganos y extracción. Las listas largas se dividen por parte del cuerpo.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus está activo, así que los menús de proyectos quedan a su cargo. Desactívalo para usar los menús de este mod.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favoritos</RM_Favorites>
+	<RM_Favorite_Add>Agregar a favoritos</RM_Favorite_Add>
+	<RM_Favorite_Remove>Quitar de favoritos</RM_Favorite_Remove>
+	<RM_Ops_Administer>Administrar drogas</RM_Ops_Administer>
+	<RM_Ops_Install>Instalar prótesis e implantes</RM_Ops_Install>
+	<RM_Ops_Removal>Órganos y extracción</RM_Ops_Removal>
+	<RM_Ops_Other>Otras operaciones</RM_Ops_Other>
+	<RM_CustomTabs>Pestañas del Arquitecto</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Ordena las pestañas como quieras, crea las tuyas y elige qué va en cada una. Un edificio marcado en una pestaña sale de la pestaña donde estaba.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Nueva pestaña</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Mi pestaña {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Pestaña sin nombre</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} elementos</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Elegir elementos</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Desplazar hacia arriba</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Desplazar hacia abajo</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Eliminar pestaña</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>¿Eliminar la pestaña "{0}"? Sus edificios vuelven a sus pestañas originales.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Edificios en "{0}"</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Mostrar solo los edificios de esta pestaña</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>en: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Restaurar el orden de las pestañas</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Esta es su pestaña original. Para moverlo, márcalo en la pestaña donde lo quieras.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} variantes)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Restaurar el contenido de las pestañas</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>¿Devolver todos los edificios a su pestaña original? Tus pestañas se conservan, pero vacías.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 elemento</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Añadir proyecto: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Todas</RM_AddBill_All>
+	<RM_AddBill_Other>Otras</RM_AddBill_Other>
+	<RM_AddBill_General>General</RM_AddBill_General>
+	<RM_AddBill_Work>Trabajo: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>No se encontraron resultados.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>También puedes hacer doble clic en una receta o presionar Enter. La ventana queda abierta para que puedas agregar más.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Grupos</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Elige qué edificios de esta pestaña comparten botón y en qué orden.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Grupos</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Cambiar de pestaña</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Suelta un edificio sobre otro para juntarlos, o entre dos botones para moverlo ahí. Arrastra un grupo por su título para mover todo el grupo. Haz clic en un edificio para ver más opciones.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>La agrupación automática está desactivada en la configuración, así que solo aparecen los grupos que armes tú.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Esta pestaña no tiene edificios para agrupar.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Desagrupar</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Sacar del grupo</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Mover al grupo</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Nuevo grupo con</RM_Groups_NewWith>
+	<RM_Groups_Reset>Regresar al modo automático</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Juntar con {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Nuevo grupo con {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Arrastra para mover o haz clic para ver las opciones.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Cambiaste el lugar de este edificio.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Todavía no está disponible.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Deshacer</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Deshace el último cambio (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Restaurar esta pestaña</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Restaurar los grupos</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>¿Dejar todos los grupos y el orden de los botones como los arma el mod?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Editar los grupos de esta pestaña...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Mover aquí</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Sacar del grupo y colocar aquí</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Mover el grupo aquí</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Cambiar de lugar dentro del grupo</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Mostrar primero en el botón</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Arrastra el título para mover todo el grupo. Suéltalo sobre otro grupo para combinarlos.</RM_Groups_HeaderTip>
+</LanguageData>

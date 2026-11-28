@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Reimagined Menus</name>
+	<author>Pedrocmota</author>
+	<packageId>Pedrocmota.ReimaginedMenus</packageId>
+	<modVersion>1.0.0</modVersion>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>A cleaner Architect and better bill menus.
+
+With a few mods installed, the Architect turns into a wall of buttons and the "Add bill" lists go on forever. Reimagined Menus puts together what belongs together, lets you arrange things your way, and gives bills and operations menus where you can actually find things.
+
+Architect
+- Beds, lamps, chairs, tables, generators, coolers and more share one button per kind. If a building can be made from different materials, the material list opens right beside it.
+- The groups come from what each building is and does, so buildings from your other mods get grouped too, with no patches needed.
+- Searching the Architect still finds the buildings inside a group.
+- Right-click any button and choose "Edit this tab's groups..." to drag buildings in and out of groups, change their order and pick which one the button shows.
+- In the mod settings you can reorder the tabs, create your own and move any building to any tab.
+
+Bills and operations
+- "Add bill" opens a window with a search box, categories, the recipes as icons and the details of the one you picked. It stays open, so you can queue several in a row. Shift+click if you'd rather have a menu.
+- The operations menu gets fixed sections, always in the same place: administer drugs, favorites, install prosthetics and implants, organs and removal. Long lists are split by body part.
+- Star any recipe or operation to keep it in Favorites.
+
+Safe to add to or remove from an existing save. Each part can be turned off on its own in the mod settings. Replaces Categorized Bill Menus and Material Sub-Menu.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+	<incompatibleWith>
+		<li>kathanon.CategorizedBillMenus</li>
+		<li>cedaro.material.submenu</li>
+	</incompatibleWith>
+</ModMetaData>

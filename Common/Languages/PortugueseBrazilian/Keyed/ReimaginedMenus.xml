@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Agrupar automaticamente construções semelhantes no menu de Arquitetura</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Construções semelhantes da mesma aba compartilham um botão. Clicar nele abre um menu com todas elas. Os grupos que você monta em "Grupos" continuam mesmo com isto desligado.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Organizar o menu "Adicionar tarefa" das bancadas</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>O botão "Adicionar tarefa" das bancadas abre uma janela com as receitas por categoria, busca e os detalhes de cada receita. Shift+clique abre um menu com submenus.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Organizar o menu de operações</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Submenus fixos, nesta ordem: administrar medicamentos, favoritos, instalar próteses e implantes, órgãos e remoção. Listas longas são divididas por parte do corpo.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>O Categorized Bill Menus está ativo, então os menus de tarefas ficam com ele. Desative-o para usar os menus deste mod.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favoritos</RM_Favorites>
+	<RM_Favorite_Add>Adicionar aos favoritos</RM_Favorite_Add>
+	<RM_Favorite_Remove>Remover dos favoritos</RM_Favorite_Remove>
+	<RM_Ops_Administer>Administrar medicamentos</RM_Ops_Administer>
+	<RM_Ops_Install>Instalar próteses e implantes</RM_Ops_Install>
+	<RM_Ops_Removal>Órgãos e remoção</RM_Ops_Removal>
+	<RM_Ops_Other>Outras cirurgias</RM_Ops_Other>
+	<RM_CustomTabs>Abas do Arquiteto</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Coloque as abas na ordem que quiser, crie as suas e escolha o que vai em cada uma. Uma construção marcada numa aba sai da aba onde estava.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Nova aba</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Minha aba {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Aba sem nome</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} itens</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Escolher itens</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Mover para cima</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Mover para baixo</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Excluir aba</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Excluir a aba "{0}"? As construções dela voltam para as abas originais.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Construções em "{0}"</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Mostrar só as construções desta aba</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>em: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Restaurar a ordem das abas</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Esta é a aba original dela. Para movê-la, marque-a na aba onde você quer que ela fique.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} variações)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Restaurar os itens das abas</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Devolver todas as construções às abas originais? Suas abas continuam, mas vazias.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 item</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Adicionar tarefa: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Todas</RM_AddBill_All>
+	<RM_AddBill_Other>Outras</RM_AddBill_Other>
+	<RM_AddBill_General>Geral</RM_AddBill_General>
+	<RM_AddBill_Work>Trabalho: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Nada corresponde à busca.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Você também pode clicar duas vezes numa receita, ou apertar Enter. A janela continua aberta para adicionar mais.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Grupos</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Escolha quais construções desta aba ficam juntas num botão, e em que ordem.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Grupos</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Trocar de aba</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Solte uma construção em cima de outra para juntar as duas, ou entre dois botões para mudá-la de lugar. Arraste um grupo pelo título para mover o grupo inteiro. Clique numa construção para mais opções.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>O agrupamento automático está desligado nas configurações, então só aparecem os grupos que você montar.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Esta aba não tem construções para agrupar.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Separar todos</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Tirar do grupo</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Mover para o grupo</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Novo grupo com</RM_Groups_NewWith>
+	<RM_Groups_Reset>Voltar ao automático</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Juntar com {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Novo grupo com {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Arraste para mover, ou clique para ver as opções.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Você mudou o lugar desta.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Ainda não disponível.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Desfazer</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Desfaz a última mudança (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Restaurar esta aba</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Restaurar os grupos</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Voltar todos os grupos e a ordem dos botões ao jeito que o mod monta?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Editar grupos desta aba...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Mover para cá</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Tirar do grupo e pôr aqui</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Mover o grupo para cá</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Mudar de lugar no grupo</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Mostrar primeiro no botão</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Arraste o título para mover o grupo inteiro. Solte em cima de outro grupo para juntar os dois.</RM_Groups_HeaderTip>
+</LanguageData>

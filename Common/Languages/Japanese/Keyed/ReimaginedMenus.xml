@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>アーキテクトメニューで似た建造物を自動でまとめる</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>同じタブ内の似た建造物が1つのボタンにまとまります。クリックすると、それらすべてを含むメニューが開きます。「グループ」で自分で作ったグループは、この設定がオフでも残ります。</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>作業台の「新しい加工」メニューを整理する</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>作業台の「新しい加工」ボタンで、カテゴリ別のレシピ、検索欄、各レシピの詳細を備えたウィンドウが開きます。Shift+クリックでは、代わりにサブメニュー付きのメニューが開きます。</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>手術メニューを整理する</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>固定のサブメニューを次の順で表示します：薬物の投与、お気に入り、義肢とインプラントの移植、臓器の摘出・除去。長いリストは身体部位ごとに分かれます。</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus が有効なため、加工メニューはそちらに任せています。このModのメニューを使うには、そちらを無効にしてください。</RM_Setting_CBMActive>
+
+	<RM_Favorites>お気に入り</RM_Favorites>
+	<RM_Favorite_Add>お気に入りに追加</RM_Favorite_Add>
+	<RM_Favorite_Remove>お気に入りから削除</RM_Favorite_Remove>
+	<RM_Ops_Administer>薬物の投与</RM_Ops_Administer>
+	<RM_Ops_Install>義肢とインプラントの移植</RM_Ops_Install>
+	<RM_Ops_Removal>臓器の摘出・除去</RM_Ops_Removal>
+	<RM_Ops_Other>その他の手術</RM_Ops_Other>
+	<RM_CustomTabs>アーキテクトのタブ</RM_CustomTabs>
+	<RM_CustomTabs_Desc>タブを好きな順に並べたり、自分でタブを作ったり、各タブに入れるものを選んだりできます。あるタブでチェックを入れた建造物は、元のタブから外れます。</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>新規タブ</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>マイタブ {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>名前のないタブ</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0}個</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>項目を選択</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>上へ移動</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>下へ移動</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>タブを削除</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>タブ「{0}」を削除しますか？中の建造物は元のタブに戻ります。</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>「{0}」の建造物</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>このタブの建造物のみ表示</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>所属：{0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>タブの順番を元に戻す</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>これは本来のタブです。移動するには、移動先のタブでチェックを入れてください。</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0}（{1}種類）</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>タブの中身を元に戻す</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>すべての建造物を元のタブに戻しますか？自分で作ったタブは残りますが、空になります。</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1個</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>新しい加工：{0}</RM_AddBill_Title>
+	<RM_AddBill_All>すべて</RM_AddBill_All>
+	<RM_AddBill_Other>その他</RM_AddBill_Other>
+	<RM_AddBill_General>一般</RM_AddBill_General>
+	<RM_AddBill_Work>作業工数：{0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>検索に一致するものがありません。</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>レシピをダブルクリックするか、Enterを押しても追加できます。続けて追加できるよう、ウィンドウは開いたままになります。</RM_AddBill_AddTip>
+	<RM_Groups_Button>グループ</RM_Groups_Button>
+	<RM_Groups_ButtonTip>このタブのどの建造物を1つのボタンにまとめるか、またその並び順を選びます。</RM_Groups_ButtonTip>
+	<RM_Groups_Title>グループ</RM_Groups_Title>
+	<RM_Groups_SwitchTab>タブを切り替え</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>建造物を別の建造物の上にドロップするとまとめられ、ボタンの間にドロップするとそこへ移動します。グループはタイトルをドラッグすると丸ごと移動できます。建造物をクリックするとその他のオプションが表示されます。</RM_Groups_Hint>
+	<RM_Groups_AutoOff>設定で自動グループ化がオフになっているため、自分で作ったグループのみ表示されます。</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>このタブにはグループ化できる建造物がありません。</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>グループを解散</RM_Groups_Dissolve>
+	<RM_Groups_Remove>グループから外す</RM_Groups_Remove>
+	<RM_Groups_MoveTo>グループへ移動</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>別の建造物と新しいグループを組む</RM_Groups_NewWith>
+	<RM_Groups_Reset>自動に戻す</RM_Groups_Reset>
+	<RM_Groups_DropJoin>{0}に加える</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>{0}と新しいグループを組む</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>ドラッグで移動、クリックでオプションを表示。</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>配置を変更済みです。</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>まだ利用できません。</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>元に戻す</RM_Groups_Undo>
+	<RM_Groups_UndoTip>直前の変更を元に戻します（Ctrl+Z）。</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>このタブを元に戻す</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>グループを元に戻す</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>すべてのグループとボタンの並び順を、Modの初期状態に戻しますか？</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>このタブのグループを編集...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>ここへ移動</RM_Groups_DropMove>
+	<RM_Groups_DropOut>グループから外してここへ移動</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>グループをここへ移動</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>グループ内の順番を変更</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>ボタンの先頭に表示</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>タイトルをドラッグするとグループ全体を移動できます。別のグループにドロップすると統合されます。</RM_Groups_HeaderTip>
+</LanguageData>

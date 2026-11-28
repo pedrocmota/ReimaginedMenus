@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Regrouper automatiquement les bâtiments similaires dans le menu Architecte</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Les bâtiments similaires d'un même onglet partagent un seul bouton. Cliquer dessus ouvre un menu qui les regroupe tous. Les groupes que vous créez vous-même dans « Groupes » sont conservés même si cette option est désactivée.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Organiser le menu « Ajouter une tâche » des établis</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Le bouton « Ajouter une tâche » des établis ouvre une fenêtre avec les recettes classées par catégorie, un champ de recherche et les détails de chaque recette. Shift+clic ouvre à la place un menu avec des sous-menus.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Organiser le menu des opérations</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Sous-menus fixes, dans cet ordre : administrer des drogues, favoris, installer des prothèses et implants, organes et retrait. Les longues listes sont réparties par partie du corps.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus est actif, les menus de tâches lui sont donc laissés. Désactivez-le pour utiliser les menus de ce mod.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favoris</RM_Favorites>
+	<RM_Favorite_Add>Ajouter aux favoris</RM_Favorite_Add>
+	<RM_Favorite_Remove>Retirer des favoris</RM_Favorite_Remove>
+	<RM_Ops_Administer>Administrer des drogues</RM_Ops_Administer>
+	<RM_Ops_Install>Installer des prothèses et implants</RM_Ops_Install>
+	<RM_Ops_Removal>Organes et retrait</RM_Ops_Removal>
+	<RM_Ops_Other>Autres opérations</RM_Ops_Other>
+	<RM_CustomTabs>Onglets du menu Architecte</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Placez les onglets dans l'ordre de votre choix, créez les vôtres et choisissez ce que contient chacun. Un bâtiment coché dans un onglet quitte l'onglet où il se trouvait.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Nouvel onglet</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Mon onglet {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Onglet sans nom</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} éléments</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Choisir le contenu</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Monter</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Descendre</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Supprimer l'onglet</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Supprimer l'onglet « {0} » ? Ses bâtiments retournent dans leurs onglets d'origine.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Bâtiments dans « {0} »</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Afficher uniquement les bâtiments de cet onglet</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>dans : {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Réinitialiser l'ordre des onglets</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>C'est son onglet d'origine. Pour le déplacer, cochez-le dans l'onglet de votre choix.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} variantes)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Réinitialiser le contenu des onglets</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Renvoyer chaque bâtiment dans son onglet d'origine ? Vos onglets sont conservés, mais vides.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 élément</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Ajouter une tâche : {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Toutes</RM_AddBill_All>
+	<RM_AddBill_Other>Autres</RM_AddBill_Other>
+	<RM_AddBill_General>Général</RM_AddBill_General>
+	<RM_AddBill_Work>Quantité de travail : {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Aucun résultat pour cette recherche.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Vous pouvez aussi double-cliquer sur une recette ou appuyer sur Enter. La fenêtre reste ouverte pour que vous puissiez en ajouter d'autres.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Groupes</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Choisissez quels bâtiments de cet onglet partagent un bouton, et dans quel ordre.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Groupes</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Changer d'onglet</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Déposez un bâtiment sur un autre pour les regrouper, ou entre deux boutons pour l'y déplacer. Faites glisser un groupe par son titre pour déplacer tout le groupe. Cliquez sur un bâtiment pour plus d'options.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Le regroupement automatique est désactivé dans les paramètres : seuls les groupes que vous créez vous-même apparaissent.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Cet onglet ne contient aucun bâtiment à regrouper.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Dissoudre le groupe</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Retirer du groupe</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Déplacer vers le groupe</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Nouveau groupe avec</RM_Groups_NewWith>
+	<RM_Groups_Reset>Revenir au mode automatique</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Regrouper avec {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Nouveau groupe avec {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Faites glisser pour déplacer, ou cliquez pour les options.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Vous avez changé l'emplacement de celui-ci.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Pas encore disponible.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Annuler</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Annuler la dernière modification (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Réinitialiser cet onglet</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Réinitialiser les groupes</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Remettre tous les groupes et l'ordre des boutons tels que le mod les définit par défaut ?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Modifier les groupes de cet onglet…</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Déplacer ici</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Retirer du groupe et placer ici</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Déplacer le groupe ici</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Changer sa place dans le groupe</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Afficher en premier sur le bouton</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Faites glisser le titre pour déplacer tout le groupe. Déposez-le sur un autre groupe pour les fusionner.</RM_Groups_HeaderTip>
+</LanguageData>

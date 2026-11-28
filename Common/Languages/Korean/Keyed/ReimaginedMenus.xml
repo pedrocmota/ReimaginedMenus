@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>구상 메뉴에서 비슷한 건물을 자동으로 묶기</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>같은 탭에 있는 비슷한 건물들이 버튼 하나를 함께 씁니다. 버튼을 누르면 그 건물들이 모두 담긴 메뉴가 열립니다. '그룹'에서 직접 만든 그룹은 이 옵션을 꺼도 유지됩니다.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>작업대의 '계획서 추가' 메뉴 정리</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>작업대의 '계획서 추가' 버튼을 누르면 분류별 레시피, 검색창, 레시피별 세부 정보가 있는 창이 열립니다. Shift+클릭하면 대신 하위 메뉴가 있는 메뉴가 열립니다.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>수술 메뉴 정리</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>고정된 하위 메뉴를 다음 순서로 보여줍니다: 약물 투여, 즐겨찾기, 보철 및 임플란트 이식, 장기 적출 및 제거. 긴 목록은 신체 부위별로 나뉩니다.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus가 활성화되어 있어 계획서 메뉴는 해당 모드가 맡습니다. 이 모드의 메뉴를 쓰려면 그 모드를 비활성화하세요.</RM_Setting_CBMActive>
+
+	<RM_Favorites>즐겨찾기</RM_Favorites>
+	<RM_Favorite_Add>즐겨찾기에 추가</RM_Favorite_Add>
+	<RM_Favorite_Remove>즐겨찾기에서 제거</RM_Favorite_Remove>
+	<RM_Ops_Administer>약물 투여</RM_Ops_Administer>
+	<RM_Ops_Install>보철 및 임플란트 이식</RM_Ops_Install>
+	<RM_Ops_Removal>장기 적출 및 제거</RM_Ops_Removal>
+	<RM_Ops_Other>기타 수술</RM_Ops_Other>
+	<RM_CustomTabs>구상 탭</RM_CustomTabs>
+	<RM_CustomTabs_Desc>탭 순서를 원하는 대로 바꾸고, 직접 탭을 만들고, 각 탭에 들어갈 항목을 고를 수 있습니다. 어떤 탭에서 체크한 건물은 원래 있던 탭에서 빠집니다.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>새 탭</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>내 탭 {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>이름 없는 탭</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0}개 항목</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>항목 선택</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>위로 이동</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>아래로 이동</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>탭 삭제</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>'{0}' 탭을 삭제할까요? 탭에 있던 건물은 원래 탭으로 돌아갑니다.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>'{0}' 탭의 건물</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>이 탭의 건물만 표시</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>소속: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>탭 순서 복원</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>이 건물의 원래 탭입니다. 옮기려면 원하는 탭에서 체크하세요.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1}가지 변형)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>탭 항목 복원</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>모든 건물을 원래 탭으로 되돌릴까요? 직접 만든 탭은 남지만 비게 됩니다.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1개 항목</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>계획서 추가: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>전체</RM_AddBill_All>
+	<RM_AddBill_Other>기타</RM_AddBill_Other>
+	<RM_AddBill_General>일반</RM_AddBill_General>
+	<RM_AddBill_Work>작업량: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>검색 결과가 없습니다.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>레시피를 더블클릭하거나 Enter를 눌러도 추가됩니다. 창은 계속 열려 있으니 더 추가할 수 있습니다.</RM_AddBill_AddTip>
+	<RM_Groups_Button>그룹</RM_Groups_Button>
+	<RM_Groups_ButtonTip>이 탭에서 어떤 건물들이 버튼 하나를 함께 쓸지, 어떤 순서로 둘지 정합니다.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>그룹</RM_Groups_Title>
+	<RM_Groups_SwitchTab>탭 전환</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>건물을 다른 건물 위에 놓으면 함께 묶이고, 두 버튼 사이에 놓으면 그 자리로 옮겨집니다. 그룹 제목을 끌면 그룹 전체를 옮길 수 있습니다. 건물을 클릭하면 더 많은 옵션이 나옵니다.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>설정에서 자동 그룹화가 꺼져 있어 직접 만든 그룹만 표시됩니다.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>이 탭에는 묶을 건물이 없습니다.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>그룹 해체</RM_Groups_Dissolve>
+	<RM_Groups_Remove>그룹에서 빼기</RM_Groups_Remove>
+	<RM_Groups_MoveTo>그룹으로 이동</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>다른 건물과 새 그룹 만들기</RM_Groups_NewWith>
+	<RM_Groups_Reset>자동으로 되돌리기</RM_Groups_Reset>
+	<RM_Groups_DropJoin>{0}에 합치기</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>새 그룹 만들기 ({0} 포함)</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>끌어서 옮기거나 클릭해서 옵션을 확인하세요.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>위치를 직접 바꾼 건물입니다.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>아직 사용할 수 없습니다.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>되돌리기</RM_Groups_Undo>
+	<RM_Groups_UndoTip>마지막 변경을 되돌립니다 (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>이 탭 복원</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>그룹 복원</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>모든 그룹과 버튼 순서를 모드 기본 상태로 되돌릴까요?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>이 탭의 그룹 편집...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>여기로 이동</RM_Groups_DropMove>
+	<RM_Groups_DropOut>그룹에서 빼서 여기로 이동</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>그룹을 여기로 이동</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>그룹 내 순서 변경</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>버튼에 맨 먼저 표시</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>제목을 끌면 그룹 전체를 옮길 수 있습니다. 다른 그룹 위에 놓으면 두 그룹이 합쳐집니다.</RM_Groups_HeaderTip>
+</LanguageData>

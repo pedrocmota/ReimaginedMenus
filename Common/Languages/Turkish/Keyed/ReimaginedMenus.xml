@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Mimari menüsündeki benzer yapıları otomatik olarak grupla</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Aynı sekmedeki benzer yapılar tek bir butonu paylaşır. Butona tıklayınca hepsini içeren bir menü açılır. "Gruplar" bölümünde kendin oluşturduğun gruplar bu ayar kapalıyken de kalır.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Tezgâhların "Sipariş ekle" menüsünü düzenle</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Tezgâhlardaki "Sipariş ekle" butonu; tarifleri kategorilere göre listeleyen, arama kutusu ve tarif ayrıntıları bulunan bir pencere açar. Shift+tık ise bunun yerine alt menülü bir menü açar.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Ameliyat menüsünü düzenle</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Şu sırayla sabit alt menüler: uyuşturucu ver, favoriler, protez ve implant naklet, organ ve parça çıkar. Uzun listeler vücut parçasına göre bölünür.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus etkin olduğu için sipariş menüleri ona bırakıldı. Bu modun menülerini kullanmak için onu devre dışı bırak.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favoriler</RM_Favorites>
+	<RM_Favorite_Add>Favorilere ekle</RM_Favorite_Add>
+	<RM_Favorite_Remove>Favorilerden çıkar</RM_Favorite_Remove>
+	<RM_Ops_Administer>Uyuşturucu ver</RM_Ops_Administer>
+	<RM_Ops_Install>Protez ve implant naklet</RM_Ops_Install>
+	<RM_Ops_Removal>Organ ve parça çıkar</RM_Ops_Removal>
+	<RM_Ops_Other>Diğer ameliyatlar</RM_Ops_Other>
+	<RM_CustomTabs>Mimari sekmeleri</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Sekmeleri istediğin sıraya koy, kendi sekmelerini oluştur ve her birinde ne olacağını seç. Bir sekmede işaretlenen yapı, önceki sekmesinden çıkar.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Yeni sekme</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Özel sekme {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>İsimsiz sekme</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} öğe</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Öğeleri seç</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Yukarı taşı</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Aşağı taşı</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Sekmeyi sil</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>"{0}" sekmesi silinsin mi? İçindeki yapılar asıl sekmelerine geri döner.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>"{0}" sekmesindeki yapılar</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Yalnızca bu sekmenin yapılarını göster</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>sekme: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Sekme sırasını sıfırla</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Bu, yapının kendi sekmesi. Taşımak için onu istediğin sekmede işaretle.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} çeşit)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Sekme içeriklerini sıfırla</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Tüm yapılar asıl sekmelerine geri gönderilsin mi? Kendi sekmelerin kalır ama boşalır.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 öğe</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Sipariş ekle: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Tümü</RM_AddBill_All>
+	<RM_AddBill_Other>Diğer</RM_AddBill_Other>
+	<RM_AddBill_General>Genel</RM_AddBill_General>
+	<RM_AddBill_Work>İş miktarı: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Aramayla eşleşen bir şey yok.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Bir tarife çift tıklayarak ya da Enter'a basarak da ekleyebilirsin. Daha fazla ekleyebilmen için pencere açık kalır.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Gruplar</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Bu sekmedeki hangi yapıların aynı butonu paylaşacağını ve hangi sırada olacağını seç.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Gruplar</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Sekme değiştir</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Birleştirmek için bir yapıyı başka bir yapının üzerine, taşımak için iki butonun arasına bırak. Grubun tamamını taşımak için başlığından sürükle. Daha fazla seçenek için bir yapıya tıkla.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Otomatik gruplama ayarlarda kapalı, bu yüzden yalnızca kendi oluşturduğun gruplar görünür.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Bu sekmede gruplanacak yapı yok.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Grubu dağıt</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Gruptan çıkar</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Gruba taşı</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Şununla yeni grup</RM_Groups_NewWith>
+	<RM_Groups_Reset>Otomatiğe döndür</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Şununla birleştir: {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Şununla yeni grup: {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Taşımak için sürükle ya da seçenekler için tıkla.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Bunun yerini sen değiştirdin.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Henüz kullanılamaz.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Geri al</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Son değişikliği geri al (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Bu sekmeyi sıfırla</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Grupları sıfırla</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Tüm gruplar ve buton sırası, modun oluşturduğu hâline döndürülsün mü?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Bu sekmenin gruplarını düzenle...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Buraya taşı</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Gruptan çıkar ve buraya koy</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Grubu buraya taşı</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Gruptaki yerini değiştir</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Butonda ilk sırada göster</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Grubun tamamını taşımak için başlığı sürükle. Birleştirmek için başka bir grubun üzerine bırak.</RM_Groups_HeaderTip>
+</LanguageData>

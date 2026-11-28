@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Автоматически группировать похожие постройки в меню «Проекты»</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Похожие постройки из одной вкладки объединяются под одной кнопкой. Нажатие на неё открывает меню со всеми вариантами. Группы, созданные вами в разделе «Группы», сохраняются, даже если эта опция выключена.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Упорядочить меню «Добавить задание» у верстаков</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Кнопка «Добавить задание» у верстаков открывает окно с заданиями по категориям, поиском и подробностями о каждом задании. Shift+щелчок вместо этого открывает меню с подменю.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Упорядочить меню процедур</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Фиксированные подменю в таком порядке: дать препараты, избранное, установить протезы и импланты, органы и удаление. Длинные списки разбиты по частям тела.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Включён мод Categorized Bill Menus, поэтому меню заданий остаются за ним. Отключите его, чтобы пользоваться меню этого мода.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Избранное</RM_Favorites>
+	<RM_Favorite_Add>Добавить в избранное</RM_Favorite_Add>
+	<RM_Favorite_Remove>Убрать из избранного</RM_Favorite_Remove>
+	<RM_Ops_Administer>Дать препараты</RM_Ops_Administer>
+	<RM_Ops_Install>Установить протезы и импланты</RM_Ops_Install>
+	<RM_Ops_Removal>Органы и удаление</RM_Ops_Removal>
+	<RM_Ops_Other>Другие процедуры</RM_Ops_Other>
+	<RM_CustomTabs>Вкладки меню «Проекты»</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Расставляйте вкладки в любом порядке, создавайте свои и выбирайте, что будет в каждой. Постройка, отмеченная во вкладке, пропадает из той, где была раньше.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Новая вкладка</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Моя вкладка {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Вкладка без названия</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>Элементов: {0}</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Выбрать элементы</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Переместить выше</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Переместить ниже</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Удалить вкладку</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Удалить вкладку «{0}»? Её постройки вернутся в исходные вкладки.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Постройки во вкладке «{0}»</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Показывать только постройки этой вкладки</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>вкладка: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Восстановить порядок вкладок</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Это исходная вкладка постройки. Чтобы перенести постройку, отметьте её в нужной вкладке.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} (вариантов: {1})</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Восстановить содержимое вкладок</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Вернуть все постройки в исходные вкладки? Ваши вкладки останутся, но станут пустыми.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 элемент</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Добавить задание: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Все</RM_AddBill_All>
+	<RM_AddBill_Other>Прочее</RM_AddBill_Other>
+	<RM_AddBill_General>Общее</RM_AddBill_General>
+	<RM_AddBill_Work>Объём работ: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Ничего не найдено.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Задание также можно добавить двойным щелчком или клавишей Enter. Окно остаётся открытым, чтобы можно было добавить ещё.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Группы</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Выберите, какие постройки этой вкладки объединяются под одной кнопкой и в каком порядке.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Группы</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Сменить вкладку</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Перетащите постройку на другую, чтобы объединить их, или между двумя кнопками, чтобы переместить её туда. Перетащите группу за заголовок, чтобы переместить её целиком. Щёлкните по постройке, чтобы открыть другие действия.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Автоматическая группировка отключена в настройках, поэтому видны только группы, созданные вами.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>В этой вкладке нет построек для группировки.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Разгруппировать</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Убрать из группы</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Переместить в группу</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Новая группа с</RM_Groups_NewWith>
+	<RM_Groups_Reset>Вернуть автоматическое размещение</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Объединить с: {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Новая группа с: {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Перетащите, чтобы переместить, или щёлкните, чтобы открыть действия.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Вы изменили расположение этой постройки.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Пока недоступно.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Отменить</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Отменить последнее изменение (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Восстановить эту вкладку</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Восстановить группы</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Вернуть все группы и порядок кнопок к виду, который задаёт мод?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Изменить группы этой вкладки...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Переместить сюда</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Убрать из группы и поставить сюда</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Переместить группу сюда</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Изменить место в группе</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Показывать первой на кнопке</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Перетащите заголовок, чтобы переместить всю группу. Отпустите её на другой группе, чтобы объединить их.</RM_Groups_HeaderTip>
+</LanguageData>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Ähnliche Bauwerke im Architekt-Menü automatisch gruppieren</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Ähnliche Bauwerke im selben Tab teilen sich eine Schaltfläche. Ein Klick darauf zeigt sie alle in einem Menü. Gruppen, die du selbst unter „Gruppen“ erstellst, bleiben auch bei deaktivierter Option erhalten.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Menü „Auftrag hinzufügen“ der Arbeitstische ordnen</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Die Schaltfläche „Auftrag hinzufügen“ an Arbeitstischen öffnet ein Fenster mit den Aufträgen nach Kategorien, einem Suchfeld und den Details zu jedem Auftrag. Shift+Klick öffnet stattdessen ein Menü mit Untermenüs.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Operationsmenü ordnen</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Feste Untermenüs in dieser Reihenfolge: Drogen verabreichen, Favoriten, Prothesen und Implantate einsetzen, Organe und Entfernung. Lange Listen werden nach Körperteil aufgeteilt.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus ist aktiv und übernimmt daher die Auftragsmenüs. Um die Menüs dieser Mod zu nutzen, deaktiviere Categorized Bill Menus.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favoriten</RM_Favorites>
+	<RM_Favorite_Add>Zu Favoriten hinzufügen</RM_Favorite_Add>
+	<RM_Favorite_Remove>Aus Favoriten entfernen</RM_Favorite_Remove>
+	<RM_Ops_Administer>Drogen verabreichen</RM_Ops_Administer>
+	<RM_Ops_Install>Prothesen und Implantate einsetzen</RM_Ops_Install>
+	<RM_Ops_Removal>Organe und Entfernung</RM_Ops_Removal>
+	<RM_Ops_Other>Sonstige Operationen</RM_Ops_Other>
+	<RM_CustomTabs>Architekt-Tabs</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Lege die Reihenfolge der Tabs fest, erstelle eigene und wähle aus, was in welchen Tab kommt. Ein Bauwerk, das du in einem Tab anhakst, verschwindet aus seinem bisherigen Tab.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Neuer Tab</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Mein Tab {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Unbenannter Tab</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} Einträge</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Inhalt wählen</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Nach oben schieben</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Nach unten schieben</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Tab löschen</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Tab „{0}“ löschen? Seine Bauwerke kehren in ihre ursprünglichen Tabs zurück.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Bauwerke in „{0}“</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Nur Bauwerke dieses Tabs anzeigen</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>in: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Tab-Reihenfolge zurücksetzen</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Das ist sein ursprünglicher Tab. Zum Verschieben hake es in dem Tab an, in dem es landen soll.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} Varianten)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Tab-Inhalte zurücksetzen</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Alle Bauwerke in ihre ursprünglichen Tabs zurückschicken? Deine eigenen Tabs bleiben bestehen, aber leer.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 Eintrag</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Auftrag hinzufügen: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Alle</RM_AddBill_All>
+	<RM_AddBill_Other>Sonstige</RM_AddBill_Other>
+	<RM_AddBill_General>Allgemein</RM_AddBill_General>
+	<RM_AddBill_Work>Arbeitsaufwand: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Keine passenden Ergebnisse.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Du kannst auch auf einen Auftrag doppelklicken oder Enter drücken. Das Fenster bleibt offen, damit du weitere hinzufügen kannst.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Gruppen</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Lege fest, welche Bauwerke dieses Tabs sich eine Schaltfläche teilen und in welcher Reihenfolge.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Gruppen</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Tab wechseln</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Ziehe ein Bauwerk auf ein anderes, um beide zusammenzufassen, oder zwischen zwei Schaltflächen, um es dorthin zu verschieben. Ziehe eine Gruppe an ihrem Titel, um die ganze Gruppe zu verschieben. Klicke auf ein Bauwerk für weitere Optionen.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Die automatische Gruppierung ist in den Einstellungen deaktiviert, daher werden nur deine eigenen Gruppen angezeigt.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Dieser Tab hat keine Bauwerke zum Gruppieren.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Gruppe auflösen</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Aus der Gruppe nehmen</RM_Groups_Remove>
+	<RM_Groups_MoveTo>In Gruppe verschieben</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Neue Gruppe mit</RM_Groups_NewWith>
+	<RM_Groups_Reset>Zurück zur Automatik</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Mit {0} gruppieren</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Neue Gruppe mit {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Ziehen zum Verschieben, klicken für Optionen.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Du hast den Platz dieses Bauwerks geändert.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Noch nicht verfügbar.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Rückgängig</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Letzte Änderung rückgängig machen (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Diesen Tab zurücksetzen</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Gruppen zurücksetzen</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Alle Gruppen und die Reihenfolge der Schaltflächen auf den Standard der Mod zurücksetzen?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Gruppen dieses Tabs bearbeiten...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Hierher verschieben</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Aus der Gruppe nehmen und hier ablegen</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Gruppe hierher verschieben</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Platz in der Gruppe ändern</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Als Erstes auf der Schaltfläche zeigen</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Ziehe den Titel, um die ganze Gruppe zu verschieben. Lege sie auf einer anderen Gruppe ab, um beide zusammenzuführen.</RM_Groups_HeaderTip>
+</LanguageData>

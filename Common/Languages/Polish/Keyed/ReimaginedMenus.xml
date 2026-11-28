@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Automatycznie grupuj podobne budynki w menu „Architekt”</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Podobne budynki z tej samej zakładki dzielą jeden przycisk. Kliknięcie go otwiera menu z nimi wszystkimi. Grupy, które tworzysz w sekcji „Grupy”, zostają nawet po wyłączeniu tej opcji.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Uporządkuj menu „Dodaj zlecenie” stołów roboczych</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>Przycisk „Dodaj zlecenie” na stołach roboczych otwiera okno z przepisami podzielonymi na kategorie, wyszukiwarką i szczegółami każdego przepisu. Shift+kliknięcie otwiera zamiast tego menu z podmenu.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Uporządkuj menu operacji</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Stałe podmenu w tej kolejności: podaj używki, ulubione, zainstaluj protezy i implanty, organy i usuwanie. Długie listy są dzielone według części ciała.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Mod Categorized Bill Menus jest włączony, więc to on obsługuje menu zleceń. Wyłącz go, aby korzystać z menu tego moda.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Ulubione</RM_Favorites>
+	<RM_Favorite_Add>Dodaj do ulubionych</RM_Favorite_Add>
+	<RM_Favorite_Remove>Usuń z ulubionych</RM_Favorite_Remove>
+	<RM_Ops_Administer>Podaj używki</RM_Ops_Administer>
+	<RM_Ops_Install>Zainstaluj protezy i implanty</RM_Ops_Install>
+	<RM_Ops_Removal>Organy i usuwanie</RM_Ops_Removal>
+	<RM_Ops_Other>Inne operacje</RM_Ops_Other>
+	<RM_CustomTabs>Zakładki menu „Architekt”</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Ustaw zakładki w dowolnej kolejności, twórz własne i wybieraj, co ma się znaleźć w każdej z nich. Budynek zaznaczony w zakładce znika z tej, w której był wcześniej.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Nowa zakładka</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>Moja zakładka {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Zakładka bez nazwy</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>Elementy: {0}</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Wybierz elementy</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Przesuń w górę</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Przesuń w dół</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Usuń zakładkę</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Usunąć zakładkę „{0}”? Jej budynki wrócą do swoich pierwotnych zakładek.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Budynki w zakładce „{0}”</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Pokaż tylko budynki z tej zakładki</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>zakładka: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Przywróć kolejność zakładek</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>To pierwotna zakładka tego budynku. Aby go przenieść, zaznacz go w docelowej zakładce.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} (warianty: {1})</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Przywróć zawartość zakładek</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Przenieść wszystkie budynki z powrotem do ich pierwotnych zakładek? Twoje zakładki zostaną, ale puste.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 element</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Dodaj zlecenie: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Wszystkie</RM_AddBill_All>
+	<RM_AddBill_Other>Inne</RM_AddBill_Other>
+	<RM_AddBill_General>Ogólne</RM_AddBill_General>
+	<RM_AddBill_Work>Nakład pracy: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Nic nie pasuje do wyszukiwania.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Możesz też dwukrotnie kliknąć przepis lub nacisnąć Enter. Okno zostaje otwarte, więc możesz dodać więcej.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Grupy</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Wybierz, które budynki z tej zakładki dzielą jeden przycisk i w jakiej kolejności.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Grupy</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Zmień zakładkę</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Upuść budynek na inny, aby je połączyć, albo między dwa przyciski, aby go tam przenieść. Przeciągnij grupę za tytuł, aby przenieść ją w całości. Kliknij budynek, aby zobaczyć więcej opcji.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Automatyczne grupowanie jest wyłączone w ustawieniach, więc widać tylko grupy utworzone ręcznie.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>W tej zakładce nie ma budynków do pogrupowania.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Rozgrupuj</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Wyjmij z grupy</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Przenieś do grupy</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Nowa grupa z</RM_Groups_NewWith>
+	<RM_Groups_Reset>Przywróć automatyczne ustawienie</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Połącz z: {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Nowa grupa z: {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Przeciągnij, aby przenieść, lub kliknij, aby zobaczyć opcje.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Położenie tego budynku zostało zmienione ręcznie.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Jeszcze niedostępne.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Cofnij</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Cofnij ostatnią zmianę (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Przywróć tę zakładkę</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Przywróć grupy</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Przywrócić wszystkie grupy i kolejność przycisków do domyślnego układu moda?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Edytuj grupy tej zakładki...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Przenieś tutaj</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Wyjmij z grupy i umieść tutaj</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Przenieś grupę tutaj</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Zmień miejsce w grupie</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Pokazuj jako pierwszy na przycisku</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Przeciągnij tytuł, aby przenieść całą grupę. Upuść ją na inną grupę, aby je połączyć.</RM_Groups_HeaderTip>
+</LanguageData>

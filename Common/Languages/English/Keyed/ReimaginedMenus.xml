@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Group similar buildings in the Architect menu automatically</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Similar buildings in the same tab share one button. Clicking it opens a menu with all of them. Groups you make yourself under "Groups" stay even with this off.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Organize the "Add bill" menu of workbenches</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>The "Add bill" button of workbenches opens a window with the recipes by category, a search box and the details of each recipe. Shift+click opens a menu with sub-menus instead.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Organize the operations menu</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Fixed sub-menus, in this order: administer drugs, favorites, install prosthetics and implants, organs and removal. Long lists are split by body part.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>Categorized Bill Menus is active, so the bill menus are left to it. Disable it to use the menus of this mod.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favorites</RM_Favorites>
+	<RM_Favorite_Add>Add to favorites</RM_Favorite_Add>
+	<RM_Favorite_Remove>Remove from favorites</RM_Favorite_Remove>
+	<RM_Ops_Administer>Administer drugs</RM_Ops_Administer>
+	<RM_Ops_Install>Install prosthetics and implants</RM_Ops_Install>
+	<RM_Ops_Removal>Organs and removal</RM_Ops_Removal>
+	<RM_Ops_Other>Other operations</RM_Ops_Other>
+	<RM_CustomTabs>Architect tabs</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Put the tabs in any order, create your own, and choose what goes in each one. A building ticked in a tab leaves the tab it was in.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>New tab</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>My tab {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Unnamed tab</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} items</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Choose items</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Move up</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Move down</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Delete tab</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Delete the tab "{0}"? Its buildings go back to their original tabs.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Buildings in "{0}"</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Only show this tab's buildings</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>in: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Restore tab order</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>This is its own tab. To move it, tick it in the tab you want it in.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} variants)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Restore tab items</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Send every building back to its original tab? Your own tabs stay, but empty.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 item</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Add bill: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>All</RM_AddBill_All>
+	<RM_AddBill_Other>Other</RM_AddBill_Other>
+	<RM_AddBill_General>General</RM_AddBill_General>
+	<RM_AddBill_Work>Work: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Nothing matches the search.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>You can also double-click a recipe, or press Enter. The window stays open so you can add more.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Groups</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Choose which buildings of this tab share a button, and in what order.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Groups</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Switch tab</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Drop a building onto another to put them together, or between two buttons to move it there. Drag a group by its title to move the whole group. Click a building for more options.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>Automatic grouping is off in the settings, so only the groups you make yourself show up.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>This tab has no buildings to group.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Split up</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Take out of the group</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Move to group</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>New group with</RM_Groups_NewWith>
+	<RM_Groups_Reset>Back to automatic</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Put with {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>New group with {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Drag to move it, or click for options.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>You changed where this one goes.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Not available yet.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Undo</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Undo the last change (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Restore this tab</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Restore groups</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Put every group and the button order back the way the mod makes them?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Edit this tab's groups...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Move here</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Take out of the group and put here</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Move the group here</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Change its place in the group</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Show first on the button</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Drag the title to move the whole group. Drop it on another group to merge them.</RM_Groups_HeaderTip>
+</LanguageData>

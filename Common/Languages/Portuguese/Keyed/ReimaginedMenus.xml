@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<RM_Setting_Grouping>Agrupar automaticamente edifícios semelhantes no menu Arquiteto</RM_Setting_Grouping>
+	<RM_Setting_Grouping_Desc>Os edifícios semelhantes do mesmo separador partilham um botão. Clicar nele abre um menu com todos eles. Os grupos que fizeres em «Grupos» mantêm-se mesmo com isto desligado.</RM_Setting_Grouping_Desc>
+	<RM_Setting_WorkbenchMenus>Organizar o menu «Adicionar tarefa» das bancadas</RM_Setting_WorkbenchMenus>
+	<RM_Setting_WorkbenchMenus_Desc>O botão «Adicionar tarefa» das bancadas abre uma janela com as receitas por categoria, uma caixa de pesquisa e os detalhes de cada receita. Shift+clique abre, em vez disso, um menu com submenus.</RM_Setting_WorkbenchMenus_Desc>
+	<RM_Setting_OperationsMenu>Organizar o menu de operações</RM_Setting_OperationsMenu>
+	<RM_Setting_OperationsMenu_Desc>Submenus fixos, por esta ordem: administrar drogas, favoritos, instalar próteses e implantes, órgãos e remoção. As listas longas são divididas por parte do corpo.</RM_Setting_OperationsMenu_Desc>
+	<RM_Setting_CBMActive>O Categorized Bill Menus está ativo, por isso os menus de tarefas ficam a cargo dele. Desativa-o para usares os menus deste mod.</RM_Setting_CBMActive>
+
+	<RM_Favorites>Favoritos</RM_Favorites>
+	<RM_Favorite_Add>Adicionar aos favoritos</RM_Favorite_Add>
+	<RM_Favorite_Remove>Remover dos favoritos</RM_Favorite_Remove>
+	<RM_Ops_Administer>Administrar drogas</RM_Ops_Administer>
+	<RM_Ops_Install>Instalar próteses e implantes</RM_Ops_Install>
+	<RM_Ops_Removal>Órgãos e remoção</RM_Ops_Removal>
+	<RM_Ops_Other>Outras operações</RM_Ops_Other>
+	<RM_CustomTabs>Separadores do Arquiteto</RM_CustomTabs>
+	<RM_CustomTabs_Desc>Põe os separadores pela ordem que quiseres, cria os teus e escolhe o que vai em cada um. Um edifício marcado num separador sai do separador onde estava.</RM_CustomTabs_Desc>
+	<RM_CustomTabs_Add>Novo separador</RM_CustomTabs_Add>
+	<RM_CustomTabs_DefaultName>O meu separador {0}</RM_CustomTabs_DefaultName>
+	<RM_CustomTabs_Unnamed>Separador sem nome</RM_CustomTabs_Unnamed>
+	<RM_CustomTabs_Count>{0} itens</RM_CustomTabs_Count>
+	<RM_CustomTabs_Choose>Escolher itens</RM_CustomTabs_Choose>
+	<RM_CustomTabs_MoveUp>Mover para cima</RM_CustomTabs_MoveUp>
+	<RM_CustomTabs_MoveDown>Mover para baixo</RM_CustomTabs_MoveDown>
+	<RM_CustomTabs_Delete>Eliminar separador</RM_CustomTabs_Delete>
+	<RM_CustomTabs_DeleteConfirm>Eliminar o separador «{0}»? Os edifícios dele voltam aos separadores originais.</RM_CustomTabs_DeleteConfirm>
+	<RM_CustomTabs_DialogTitle>Edifícios em «{0}»</RM_CustomTabs_DialogTitle>
+	<RM_CustomTabs_OnlyThisTab>Mostrar só os edifícios deste separador</RM_CustomTabs_OnlyThisTab>
+	<RM_CustomTabs_InOtherTab>em: {0}</RM_CustomTabs_InOtherTab>
+	<RM_Tabs_ResetOrder>Repor a ordem dos separadores</RM_Tabs_ResetOrder>
+	<RM_Tabs_OwnTabTip>Este é o separador original dele. Para o mover, marca-o no separador onde o queres pôr.</RM_Tabs_OwnTabTip>
+	<RM_Tabs_Variants>{0} ({1} variantes)</RM_Tabs_Variants>
+	<RM_Tabs_ResetItems>Repor o conteúdo dos separadores</RM_Tabs_ResetItems>
+	<RM_Tabs_ResetItemsConfirm>Devolver todos os edifícios aos separadores originais? Os teus separadores mantêm-se, mas vazios.</RM_Tabs_ResetItemsConfirm>
+	<RM_CustomTabs_CountOne>1 item</RM_CustomTabs_CountOne>
+	<RM_AddBill_Title>Adicionar tarefa: {0}</RM_AddBill_Title>
+	<RM_AddBill_All>Todas</RM_AddBill_All>
+	<RM_AddBill_Other>Outras</RM_AddBill_Other>
+	<RM_AddBill_General>Geral</RM_AddBill_General>
+	<RM_AddBill_Work>Trabalho: {0}</RM_AddBill_Work>
+	<RM_AddBill_NoResults>Nada corresponde à pesquisa.</RM_AddBill_NoResults>
+	<RM_AddBill_AddTip>Também podes fazer duplo clique numa receita ou premir Enter. A janela fica aberta para poderes adicionar mais.</RM_AddBill_AddTip>
+	<RM_Groups_Button>Grupos</RM_Groups_Button>
+	<RM_Groups_ButtonTip>Escolhe que edifícios deste separador partilham um botão, e por que ordem.</RM_Groups_ButtonTip>
+	<RM_Groups_Title>Grupos</RM_Groups_Title>
+	<RM_Groups_SwitchTab>Mudar de separador</RM_Groups_SwitchTab>
+	<RM_Groups_Hint>Larga um edifício em cima de outro para os juntar, ou entre dois botões para o mudar de sítio. Arrasta um grupo pelo título para mover o grupo inteiro. Clica num edifício para mais opções.</RM_Groups_Hint>
+	<RM_Groups_AutoOff>O agrupamento automático está desligado nas definições, por isso só aparecem os grupos que fizeres.</RM_Groups_AutoOff>
+	<RM_Groups_Nothing>Este separador não tem edifícios para agrupar.</RM_Groups_Nothing>
+	<RM_Groups_Dissolve>Desagrupar</RM_Groups_Dissolve>
+	<RM_Groups_Remove>Retirar do grupo</RM_Groups_Remove>
+	<RM_Groups_MoveTo>Mover para o grupo</RM_Groups_MoveTo>
+	<RM_Groups_NewWith>Novo grupo com</RM_Groups_NewWith>
+	<RM_Groups_Reset>Voltar ao automático</RM_Groups_Reset>
+	<RM_Groups_DropJoin>Juntar a {0}</RM_Groups_DropJoin>
+	<RM_Groups_DropNew>Novo grupo com {0}</RM_Groups_DropNew>
+	<RM_Groups_ItemTip>Arrasta para mover, ou clica para ver as opções.</RM_Groups_ItemTip>
+	<RM_Groups_EditedTip>Mudaste o sítio deste edifício.</RM_Groups_EditedTip>
+	<RM_Groups_UnavailableTip>Ainda não está disponível.</RM_Groups_UnavailableTip>
+	<RM_Groups_Undo>Anular</RM_Groups_Undo>
+	<RM_Groups_UndoTip>Anula a última alteração (Ctrl+Z).</RM_Groups_UndoTip>
+	<RM_Groups_ResetTab>Repor este separador</RM_Groups_ResetTab>
+	<RM_Groups_ResetAll>Repor os grupos</RM_Groups_ResetAll>
+	<RM_Groups_ResetAllConfirm>Repor todos os grupos e a ordem dos botões tal como o mod os cria?</RM_Groups_ResetAllConfirm>
+	<RM_Groups_EditFromArchitect>Editar os grupos deste separador...</RM_Groups_EditFromArchitect>
+	<RM_Groups_DropMove>Mover para aqui</RM_Groups_DropMove>
+	<RM_Groups_DropOut>Retirar do grupo e pôr aqui</RM_Groups_DropOut>
+	<RM_Groups_DropMoveGroup>Mover o grupo para aqui</RM_Groups_DropMoveGroup>
+	<RM_Groups_DropReorder>Mudar de posição no grupo</RM_Groups_DropReorder>
+	<RM_Groups_MakeFirst>Mostrar primeiro no botão</RM_Groups_MakeFirst>
+	<RM_Groups_HeaderTip>Arrasta o título para mover o grupo inteiro. Larga-o em cima de outro grupo para os juntar.</RM_Groups_HeaderTip>
+</LanguageData>
